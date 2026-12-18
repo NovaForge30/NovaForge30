@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey folks, I'm NovaForge30
 
-<!--
-**NovaForge30/NovaForge30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical writer who big on woodworking
 
-Here are some ideas to get you started:
+Hey there, I'm a researcher. Learning Croatian & Bulgarian. Enjoys writing SQL. 🔥
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech I use:** JavaScript & React, JavaScript & Node.js, Haskell, Dart, Python, C
+
+**Quick intro:** Technical writer · Go & Docker.
+
+**Currently:** Building a data pipeline; Learning Kotlin and Python.
+
+**Spoken languages:** Learning Croatian
+
+Cheers!
